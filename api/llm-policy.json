@@ -1,0 +1,14 @@
+{
+  "routing_rules": [
+    {
+      "task_type": "reasoning",
+      "model": "deepseek"
+    },
+    {
+      "task_type": "code",
+      "model": "deepseek"
+    }
+  ],
+  "arbiter": "nemotron-3",
+  "disagreement_threshold": 0.5
+}
